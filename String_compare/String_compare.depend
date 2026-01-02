@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1571985679 source:c:\users\nitish deogam\desktop\c projects\string_compare\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

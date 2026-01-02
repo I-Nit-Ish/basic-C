@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1569665348 source:c:\users\nitish deogam\desktop\c projects\c_type\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+

@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1567521541 source:c:\users\nitish deogam\desktop\c projects\10.header file\main.c
+	<stdio.h>
+	<stdlib.h>
+	"Buckysinfo.h"
+
+1567521541 c:\users\nitish deogam\desktop\c projects\10.header file\buckysinfo.h
+

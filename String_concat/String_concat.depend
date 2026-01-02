@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1572021988 source:c:\users\nitish deogam\desktop\c projects\string_concat\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

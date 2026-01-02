@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1570089885 source:c:\users\nitish deogam\desktop\c projects\word count\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
